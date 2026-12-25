@@ -1,85 +1,86 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=250&section=header&text=Ajay%20Gurjar&fontSize=50&fontAlignY=35&fontColor=ffffff&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20MERN%20%7C%20AWS%20%7C%20Docker&descAlignY=75&descSize=18)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=220&section=header&text=Ajay%20Gurjar&fontSize=52&fontAlignY=35&fontColor=ffffff&animation=fadeIn&desc=Associate%20Software%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=56&descSize=18" width="100%" alt="Ajay Gurjar, Associate Software Engineer and Full Stack Developer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+(MERN);Software+Engineer+Intern;M.Pharmacy+Student+%E2%86%92+Self-Taught+Developer;Open+to+Full-Time+Opportunities)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=React+%C2%B7+Angular+%C2%B7+Node.js+%C2%B7+TypeScript;PostgreSQL+%C2%B7+MongoDB+%C2%B7+RabbitMQ;From+M.Pharmacy+to+Software+Engineering" alt="React, Angular, Node.js, TypeScript, PostgreSQL, MongoDB, RabbitMQ. From M.Pharmacy to software engineering" /></a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=ajayygurjar&color=6366f1&style=flat&label=Profile+Views)
+<a href="https://www.linkedin.com/in/ajayygurjar/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ajay161651@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-# 💫 About Me:
-🌍 Based in Bhopal, India
-🎓 Pursuing my **M.Pharmacy**, but building my career as a **Full Stack Developer (MERN)**
-💼 **Software Engineer Intern**, working on full-stack feature development in an agile team
-🚀 Open to **full-time Full Stack Developer** opportunities
-⚡ Fun fact: I'm a classic nerd who loves code, chess, and problem-solving!
-🏐 Hobbies: National/State-level **netball player & team captain** (2 National + 7 State Championships, 4 State titles), chess, and reading
+## 💫 About Me
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajayygurjar/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ajay161651@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/ajayygurjar)
+I'm an **Associate Software Engineer at Simplify3x**, building features for two B2B SaaS products across React, Angular, Node.js and Java.
 
-# 💻 Tech Stack:
+- 🎓 M.Pharmacy graduate who moved into software
+- 📍 Bhopal, India
+- 🏐 National netball player (2 National and 7 State Championships, 4 State titles)
+- ♟️ Chess, reading and problem-solving
 
-**Languages**
-![](https://skillicons.dev/icons?i=js,ts,html,css)
+## 💼 Experience
 
-**Frontend**
-![](https://skillicons.dev/icons?i=react,redux,vite,tailwind,bootstrap)
+**Associate Software Engineer**, Simplify3x *(Sep 2026 – Present)*
+- 📄 Document workflows: versioning, review and approval with e-signatures, PDF export
+- ⚙️ Queue-based document import and event-driven email workflows (BullMQ, RabbitMQ)
 
-**Backend**
-![](https://skillicons.dev/icons?i=nodejs,express)
+**Software Engineer Intern**, Simplify3x *(May – Aug 2026)*
+- 🔐 Role-based access control, page analytics and audit logging
+- 🐳 Containerized services with Docker
 
-**Database & Cloud**
-![](https://skillicons.dev/icons?i=mongodb,mysql,firebase,aws,docker)
+## 🛠️ Featured Projects
 
-**Tools**
-![](https://skillicons.dev/icons?i=git,github,githubactions,postman,npm,vscode,netlify)
+### 🛒 Shoppy
+**Full-stack e-commerce platform**
 
-## 🧠 Core Skills:
-Beyond the languages/frameworks above, from my day-to-day work and coursework:
-- 🔐 **Role-Based Access Control (RBAC)** & **JWT Authentication**
-- 🏗️ **MVC Architecture** & **RESTful API Design**
-- ☁️ **AWS**: EC2, S3, IAM, ECR, RDS
-- 📐 **Data Structures & Algorithms**, Database Design & Normalization
-- 🔄 Git/GitHub workflows, Agile/Scrum, Code Reviews, CI/CD-oriented shipping
+Admin dashboard and customer storefront, with Firebase Realtime Database sync, Firebase Auth and Redux Toolkit for cart and checkout state.
 
-# 🛠️ Featured Projects:
-
-**Shoppy — Full-Stack E-commerce Platform**
-Dual-interface architecture (Admin Dashboard + Customer storefront) with Firebase Realtime Database sync, Firebase Auth, and Redux Toolkit for cart/checkout state.
 `React` `Redux Toolkit` `Firebase` `Bootstrap` `Axios`
-[Live](https://shoppy-user.netlify.app) · [GitHub](https://github.com/ajayygurjar/Shoppy_User)
 
-**ChroniCare — Healthcare Management Platform**
-Role-based dashboards for patients & doctors, appointment booking with real-time availability, and a digital medical records/prescription module.
-`React` `Redux Toolkit` `Firebase` `Bootstrap` `Vite`
-[Live](https://chronicare-ffd95.web.app) · [GitHub](https://github.com/ajayygurjar/ChroniCare)
+[**Live demo**](https://shoppy-user.netlify.app) · [**Code**](https://github.com/ajayygurjar/Shoppy_User)
 
-**Expense Tracker — Financial Management App**
-Full-stack finance app with JWT auth, MVC architecture, a normalized MySQL schema, and server-side pagination for large datasets.
+### 🏥 ChroniCare
+**Healthcare management platform**
+
+Portal for patients and doctors with appointment booking, medical history and prescriptions, backed by a TypeScript API and PostgreSQL.
+
+`React` `Redux Toolkit` `Node.js` `TypeScript` `Express` `PostgreSQL`
+
+[**Live demo**](https://chronicare-ffd95.web.app) · [**Code**](https://github.com/ajayygurjar/ChroniCare)
+
+### 💰 Expense Tracker
+**Financial management app**
+
+Full-stack finance app with JWT auth, MVC architecture, a normalized MySQL schema and server-side pagination for large datasets.
+
 `React` `Node.js` `Express` `MySQL`
-[GitHub](https://github.com/ajayygurjar/Expense_Tracker)
 
-# 📜 Certifications:
-- Frontend Development — Sharpener.tech (React.js, Redux, State Management, Firebase)
-- Backend Development — Sharpener.tech *(in progress)* (Node.js, Express.js, RESTful APIs, Database Management)
+[**Code**](https://github.com/ajayygurjar/Expense_Tracker)
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ajayygurjar&theme=codeSTACKr&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ajayygurjar&theme=codeSTACKr&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ajayygurjar&theme=codeSTACKr&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+## 💻 Tech Stack
 
-## 🏆 GitHub Trophies:
-[![trophy](https://github-profile-trophy.vercel.app/?username=ajayygurjar&theme=algolia&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+<table>
+<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=js,ts,java,html,css" height="40" alt="js, ts, java, html, css" /></td></tr>
+<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,angular,redux,vite,tailwind,bootstrap" height="40" alt="react, angular, redux, vite, tailwind, bootstrap" /></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,spring" height="40" alt="nodejs, express, spring" /></td></tr>
+<tr><td><b>Database &amp; Queues</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,rabbitmq,firebase" height="40" alt="postgres, mongodb, mysql, redis, rabbitmq, firebase" /></td></tr>
+<tr><td><b>Cloud &amp; Tools</b></td><td><img src="https://skillicons.dev/icons?i=aws,docker,git,github,gitlab,postman,vitest,netlify,vscode" height="40" alt="aws, docker, git, github, gitlab, postman, vitest, netlify, vscode" /></td></tr>
+</table>
 
-## 🐍 Contribution Snake:
-![Snake animation](https://raw.githubusercontent.com/ajayygurjar/ajayygurjar/output/github-contribution-grid-snake.svg)
+## 🧠 Core Skills
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+`REST APIs` `Microservices` `JWT` `RBAC` `Socket.IO` `MVC` `Database Design` `DSA` `AWS (EC2 · S3 · IAM · ECR · RDS)`
 
-# 🤗 Thanks for the visit
-![](https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7d484dc9-68a9-4ee6-a767-aea59035c12d?width=150)
+## 📜 Education & Certifications
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 🎓 **M.Pharmacy** (Pharmaceutical Chemistry) and **B.Pharmacy**, Technocrats Institute of Technology
+- 📘 **Frontend** and **Backend Development**, Sharpener.tech
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ajayygurjar/ajayygurjar/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake animation" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:8b5cf6&height=100&section=footer" width="100%" alt="" />
+</div>
